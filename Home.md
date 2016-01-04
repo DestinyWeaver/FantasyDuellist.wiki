@@ -21,4 +21,4 @@ If moves are pending, they will be shown first in, first out, with options to sk
 
 A simple economy will allow for item shopping.
 
-Combat is described in the Fantasy Adventure Rulebook for now. There will certainly be refinements.
+Combat is described in the [Fantasy Adventure Rulebook](https://docs.google.com/document/d/1XvubEC22XUyut-HOg-q6SV_yAHvza5Eejc2pGlbx19g/edit?usp=sharing) for now. There will certainly be refinements.
