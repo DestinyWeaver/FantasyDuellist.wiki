@@ -17,7 +17,7 @@ The first thing a new player will see is a choice of origin, from 12 possibiliti
 
 That is the extent of character creation. The game will then say "Your destiny is combat!" Click to proceed.
 
-If moves are pending, they will be shown first in, first out, with options to skip or switch to a different screen. One click makes a move. If no moves are pending, a list of characters will be shown, with option to create another character. If only one character is owned, a list of active duels will be shown, with option to challenge.
+If moves are pending, they will be shown first in, first out, with options to skip or switch to a different screen. One click makes a move. If no moves are pending, a list of characters will be shown, with option to create another character. If only one character is owned, a list of active duels will be shown, with option to start a new one.
 
 A simple economy will allow for item shopping.
 
